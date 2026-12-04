@@ -353,5 +353,20 @@ int main()
 ```
 
 ### Output:
+```
+Enter number of subjects: 3
+Enter subject name and marks: Mathematics 95
+Enter subject name and marks: English 85
+Enter subject name and marks: Programming 98
 
-```text
+Subject Details:
+Subject: Mathematics
+Marks: 95
+Subject: English
+Marks: 85
+Subject: Programming
+Marks: 98
+```
+Result:
+
+Thus, the program to store and display student subject details using structures and dynamic memory allocation was implemented successfully.
